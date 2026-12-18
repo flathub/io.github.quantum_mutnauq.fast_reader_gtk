@@ -32,5 +32,5 @@ modules:
     sources:
       - type: git
         url: https://github.com/Quantum-mutnauQ/Fast_Reader_GTK.git
-        commit: 39e79c63f15681e47e7605068f3d8ea4b8018578
-        tag: v8.2
+        commit: 085bcb29b03d05c363a9a81546a5cf40c9d5c1d4
+        tag: v8.3
